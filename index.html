@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoet" content="width=device_width, initial_scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Survey Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Programming survey form</h1>
+        </header>
+
+        <form id="formContent">
+            <div class="basicInformation">
+                <label>name<br></label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="basicInformation">
+                <label><br>Email<br></label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="basicInformation">
+                <label><br>Age<br></label>
+                <input type="number" placeholder="Enter your age" required>
+            </div>
+
+            <div class="basicInformation">
+                <label><br>Which option best describes you?<br></label>
+                <select>
+                    <option value="student">student</option>
+                    <option value="intern">intern</option>
+                    <option value="employee">employee</option>
+                    <option value="unemployed">unemployed</option>
+                </select>
+            </div>
+
+            <div class="basicInformation">
+                <p>Would you recommend coding to a friend?</p>
+                <input type="radio" id="yesOption" value="Yes" name="choiceCoding">
+                <label for="yesOption">Yes</label>
+                <input type="radio" id="noOption" value="No" name="choiceCoding">
+                <label for="noOption">No</label>
+                <input type="radio" id="maybeOption" value="Maybe" name="choiceCoding">
+                <label for="maybeOption">Maybe</label>
+            </div>
+
+            <div class="basicInformation">
+                <p>Languages and frameworks knwon (check all that apply)</p>
+                <input type="checkbox" id="C_lang" name="technology1" value="C">
+                <label for="C_lang">C</label><br>
+
+                <input type="checkbox" id="C++_lang" name="technology2" value="C++">
+                <label for="C++_lang">C++</label><br>
+
+                <input type="checkbox" id="C#_lang" name="technology3" value="C#">
+                <label for="C#_lang">C#</label><br>
+
+                <input type="checkbox" id="Java_lang" name="technology4" value="Java">
+                <label for="Java_lang">Java</label><br>
+
+                <input type="checkbox" id="Python_lang" name="technology5" value="Python">
+                <label for="Python_lang">Python</label><br>
+
+                <input type="checkbox" id="Javascript_lang" name="technology6" value="Javascript">
+                <label for="Javascript_lang">Javascript</label><br>
+
+                <input type="checkbox" id="React_lang" name="technology7" value="React">
+                <label for="React_lang">React</label><br>
+
+                <input type="checkbox" id="Angular_lang" name="technology8" value="Angular">
+                <label for="Angular_lang">Angular</label><br>
+
+                <input type="checkbox" id="Django_lang" name="technology9" value="Django">
+                <label for="Django_lang">Django</label><br>
+
+                <input type="checkbox" id="Spring_lang" name="technology10" value="Spring">
+                <label for="Spring_lang">Spring</label><br>
+            </div>
+
+            <div class="basicInformation">
+                <label for="comment">Any comments or suggestions</label>
+                <textarea name="comment" id="comment" placeholder="Enter your comment here">
+
+                </textarea>
+            </div>
+
+            <button type="submit" value="submit">Submit</button>
+
+        </form>
+        <footer>
+            <p>Created by Sahand Omarzai. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
